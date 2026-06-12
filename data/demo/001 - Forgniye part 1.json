@@ -1,0 +1,2055 @@
+{
+  "source": "001 - Forgniye part 1",
+  "duration": 1379.21,
+  "sources": {
+    "whisper": true,
+    "yamnet": true
+  },
+  "stats": {
+    "laughter_events": 34,
+    "energy_events": 2
+  },
+  "timeline": [
+    {
+      "time": 4.32,
+      "type": "laughter",
+      "class": "Laughter",
+      "score": 0.2515
+    },
+    {
+      "time": 4.8,
+      "type": "laughter",
+      "class": "Laughter",
+      "score": 0.1977
+    },
+    {
+      "time": 4.8,
+      "type": "laughter",
+      "class": "Giggle",
+      "score": 0.1315
+    },
+    {
+      "time": 5.28,
+      "type": "laughter",
+      "class": "Laughter",
+      "score": 0.104
+    },
+    {
+      "time": 7.4,
+      "type": "speech",
+      "text": "I didn't mean to press that button."
+    },
+    {
+      "time": 9.56,
+      "type": "speech",
+      "text": "I was saving that one."
+    },
+    {
+      "time": 12.96,
+      "type": "laughter",
+      "class": "Laughter",
+      "score": 0.1248
+    },
+    {
+      "time": 13.88,
+      "type": "speech",
+      "text": "That is such a smooth fucking button, bro."
+    },
+    {
+      "time": 16.88,
+      "type": "speech",
+      "text": "Hey, no commentary, no commentary, no commentary."
+    },
+    {
+      "time": 21.1,
+      "type": "speech",
+      "text": "Just occasional fart noise."
+    },
+    {
+      "time": 31.53,
+      "type": "speech",
+      "text": "Yeah, safe."
+    },
+    {
+      "time": 33.05,
+      "type": "speech",
+      "text": "Only that."
+    },
+    {
+      "time": 34.33,
+      "type": "speech",
+      "text": "Smooth."
+    },
+    {
+      "time": 34.85,
+      "type": "speech",
+      "text": "You gotta time it."
+    },
+    {
+      "time": 35.81,
+      "type": "speech",
+      "text": "Yeah, I'm trying to time it."
+    },
+    {
+      "time": 37.01,
+      "type": "speech",
+      "text": "That's what I'm doing."
+    },
+    {
+      "time": 49.58,
+      "type": "speech",
+      "text": "What is happening?"
+    },
+    {
+      "time": 51.52,
+      "type": "speech",
+      "text": "No."
+    },
+    {
+      "time": 53.44,
+      "type": "speech",
+      "text": "That was untimed."
+    },
+    {
+      "time": 56.82,
+      "type": "speech",
+      "text": "Smooth."
+    },
+    {
+      "time": 57.66,
+      "type": "speech",
+      "text": "The guy just killed himself."
+    },
+    {
+      "time": 59.04,
+      "type": "laughter",
+      "class": "Baby laughter",
+      "score": 0.1416
+    },
+    {
+      "time": 59.04,
+      "type": "laughter",
+      "class": "Laughter",
+      "score": 0.3395
+    },
+    {
+      "time": 59.04,
+      "type": "laughter",
+      "class": "Giggle",
+      "score": 0.1784
+    },
+    {
+      "time": 60.34,
+      "type": "speech",
+      "text": "I want to end it all."
+    },
+    {
+      "time": 62.24,
+      "type": "speech",
+      "text": "He pulled his ass."
+    },
+    {
+      "time": 83.04,
+      "type": "laughter",
+      "class": "Baby laughter",
+      "score": 0.639
+    },
+    {
+      "time": 83.04,
+      "type": "laughter",
+      "class": "Laughter",
+      "score": 0.8281
+    },
+    {
+      "time": 83.04,
+      "type": "laughter",
+      "class": "Giggle",
+      "score": 0.1395
+    },
+    {
+      "time": 83.52,
+      "type": "laughter",
+      "class": "Baby laughter",
+      "score": 0.1446
+    },
+    {
+      "time": 83.52,
+      "type": "laughter",
+      "class": "Laughter",
+      "score": 0.3637
+    },
+    {
+      "time": 83.52,
+      "type": "laughter",
+      "class": "Giggle",
+      "score": 0.3049
+    },
+    {
+      "time": 84.0,
+      "type": "laughter",
+      "class": "Laughter",
+      "score": 0.1173
+    },
+    {
+      "time": 84.0,
+      "type": "laughter",
+      "class": "Giggle",
+      "score": 0.1961
+    },
+    {
+      "time": 84.48,
+      "type": "laughter",
+      "class": "Laughter",
+      "score": 0.2804
+    },
+    {
+      "time": 84.96,
+      "type": "laughter",
+      "class": "Laughter",
+      "score": 0.177
+    },
+    {
+      "time": 85.44,
+      "type": "laughter",
+      "class": "Laughter",
+      "score": 0.3123
+    },
+    {
+      "time": 85.44,
+      "type": "laughter",
+      "class": "Giggle",
+      "score": 0.1181
+    },
+    {
+      "time": 87.36,
+      "type": "laughter",
+      "class": "Laughter",
+      "score": 0.1899
+    },
+    {
+      "time": 87.36,
+      "type": "laughter",
+      "class": "Giggle",
+      "score": 0.2203
+    },
+    {
+      "time": 87.84,
+      "type": "laughter",
+      "class": "Laughter",
+      "score": 0.1659
+    },
+    {
+      "time": 90.0,
+      "type": "speech",
+      "text": "Oh my god."
+    },
+    {
+      "time": 98.17,
+      "type": "speech",
+      "text": "No way."
+    },
+    {
+      "time": 99.41,
+      "type": "speech",
+      "text": "Cover your anus, man."
+    },
+    {
+      "time": 109.82,
+      "type": "speech",
+      "text": "Watch this build better with friend himself."
+    },
+    {
+      "time": 113.95,
+      "type": "speech",
+      "text": "No."
+    },
+    {
+      "time": 114.51,
+      "type": "speech",
+      "text": "Build up."
+    },
+    {
+      "time": 114.89,
+      "type": "speech",
+      "text": "Build up."
+    },
+    {
+      "time": 115.19,
+      "type": "speech",
+      "text": "Oh, I'm gonna die in a storm."
+    },
+    {
+      "time": 117.28,
+      "type": "speech",
+      "text": "You got this, Tom."
+    },
+    {
+      "time": 118.26,
+      "type": "speech",
+      "text": "He's low."
+    },
+    {
+      "time": 119.38,
+      "type": "speech",
+      "text": "I got no max."
+    },
+    {
+      "time": 121.45,
+      "type": "speech",
+      "text": "How did that do 30?"
+    },
+    {
+      "time": 122.77,
+      "type": "speech",
+      "text": "Oh my god."
+    },
+    {
+      "time": 124.35,
+      "type": "speech",
+      "text": "Mid-air kill."
+    },
+    {
+      "time": 125.61,
+      "type": "speech",
+      "text": "Taha the risk."
+    },
+    {
+      "time": 127.35,
+      "type": "speech",
+      "text": "Fuck."
+    },
+    {
+      "time": 128.49,
+      "type": "speech",
+      "text": "I just look all the way up."
+    },
+    {
+      "time": 129.93,
+      "type": "speech",
+      "text": "Well, guess I'm fucked."
+    },
+    {
+      "time": 137.16,
+      "type": "speech",
+      "text": "Yeet."
+    },
+    {
+      "time": 137.96,
+      "type": "speech",
+      "text": "Ah."
+    },
+    {
+      "time": 139.17,
+      "type": "speech",
+      "text": "Taha killed me."
+    },
+    {
+      "time": 140.69,
+      "type": "speech",
+      "text": "Yes."
+    },
+    {
+      "time": 144.39,
+      "type": "speech",
+      "text": "I'm scared of safe land."
+    },
+    {
+      "time": 145.97,
+      "type": "speech",
+      "text": "I'm pumping."
+    },
+    {
+      "time": 146.55,
+      "type": "speech",
+      "text": "I don't drop houses."
+    },
+    {
+      "time": 147.63,
+      "type": "speech",
+      "text": "I pump a load in his face."
+    },
+    {
+      "time": 148.65,
+      "type": "speech",
+      "text": "Whoa."
+    },
+    {
+      "time": 148.95,
+      "type": "speech",
+      "text": "That sucks."
+    },
+    {
+      "time": 152.33,
+      "type": "speech",
+      "text": "Better go down."
+    },
+    {
+      "time": 154.79,
+      "type": "speech",
+      "text": "Whoops."
+    },
+    {
+      "time": 155.29,
+      "type": "speech",
+      "text": "Not that."
+    },
+    {
+      "time": 156.07,
+      "type": "speech",
+      "text": "You didn't take any damage, though, so."
+    },
+    {
+      "time": 158.21,
+      "type": "speech",
+      "text": "Bruh."
+    },
+    {
+      "time": 158.71,
+      "type": "speech",
+      "text": "I'm sorry, John."
+    },
+    {
+      "time": 159.47,
+      "type": "speech",
+      "text": "Watch out."
+    },
+    {
+      "time": 160.05,
+      "type": "speech",
+      "text": "Watch out."
+    },
+    {
+      "time": 160.15,
+      "type": "speech",
+      "text": "You're safe."
+    },
+    {
+      "time": 161.32,
+      "type": "speech",
+      "text": "He has high ground on."
+    },
+    {
+      "time": 162.5,
+      "type": "speech",
+      "text": "Yeah."
+    },
+    {
+      "time": 163.85,
+      "type": "speech",
+      "text": "I need an apple."
+    },
+    {
+      "time": 164.71,
+      "type": "speech",
+      "text": "So does John."
+    },
+    {
+      "time": 165.33,
+      "type": "speech",
+      "text": "But all he moves."
+    },
+    {
+      "time": 169.25,
+      "type": "speech",
+      "text": "Can't."
+    },
+    {
+      "time": 169.69,
+      "type": "speech",
+      "text": "Sneak behind him."
+    },
+    {
+      "time": 171.03,
+      "type": "speech",
+      "text": "You could rush him with an impulse and hope for the best."
+    },
+    {
+      "time": 174.76,
+      "type": "speech",
+      "text": "Let them play."
+    },
+    {
+      "time": 175.96,
+      "type": "speech",
+      "text": "Or you could have shot John out while he was bridging in the sky all the way over."
+    },
+    {
+      "time": 179.32,
+      "type": "speech",
+      "text": "Yeah."
+    },
+    {
+      "time": 181.08,
+      "type": "speech",
+      "text": "Oh."
+    },
+    {
+      "time": 181.74,
+      "type": "speech",
+      "text": "Oh, he's flashed."
+    },
+    {
+      "time": 182.58,
+      "type": "speech",
+      "text": "Keep spraying."
+    },
+    {
+      "time": 183.6,
+      "type": "speech",
+      "text": "Oh, I'm so low."
+    },
+    {
+      "time": 187.7,
+      "type": "speech",
+      "text": "That's unlucky."
+    },
+    {
+      "time": 189.17,
+      "type": "speech",
+      "text": "Taha died?"
+    },
+    {
+      "time": 190.53,
+      "type": "speech",
+      "text": "Yeah."
+    },
+    {
+      "time": 190.89,
+      "type": "speech",
+      "text": "Taha died."
+    },
+    {
+      "time": 191.45,
+      "type": "speech",
+      "text": "You got this."
+    },
+    {
+      "time": 193.16,
+      "type": "speech",
+      "text": "Yeah."
+    },
+    {
+      "time": 193.52,
+      "type": "speech",
+      "text": "Oh, you guys are both pecking?"
+    },
+    {
+      "time": 194.58,
+      "type": "speech",
+      "text": "Oh my god."
+    },
+    {
+      "time": 195.1,
+      "type": "speech",
+      "text": "Oh."
+    },
+    {
+      "time": 197.7,
+      "type": "speech",
+      "text": "Okay."
+    },
+    {
+      "time": 198.08,
+      "type": "speech",
+      "text": "Rob, I'm 32 health right now."
+    },
+    {
+      "time": 199.28,
+      "type": "speech",
+      "text": "No shields."
+    },
+    {
+      "time": 199.96,
+      "type": "speech",
+      "text": "No nothing, yo."
+    },
+    {
+      "time": 201.06,
+      "type": "speech",
+      "text": "Bro, I think what you gotta do is you gotta rush him."
+    },
+    {
+      "time": 203.46,
+      "type": "speech",
+      "text": "Rush him and hope for the best."
+    },
+    {
+      "time": 204.54,
+      "type": "speech",
+      "text": "Because it's either you rush him or he rushes you."
+    },
+    {
+      "time": 206.36,
+      "type": "speech",
+      "text": "Okay."
+    },
+    {
+      "time": 206.84,
+      "type": "speech",
+      "text": "Or ."
+    },
+    {
+      "time": 207.44,
+      "type": "speech",
+      "text": "What's the point?"
+    },
+    {
+      "time": 208.46,
+      "type": "speech",
+      "text": "How are you doing that?"
+    },
+    {
+      "time": 210.14,
+      "type": "speech",
+      "text": "Stop it."
+    },
+    {
+      "time": 210.54,
+      "type": "speech",
+      "text": "Oh my god."
+    },
+    {
+      "time": 211.66,
+      "type": "speech",
+      "text": "John."
+    },
+    {
+      "time": 212.88,
+      "type": "speech",
+      "text": "Hey."
+    },
+    {
+      "time": 213.62,
+      "type": "speech",
+      "text": "Hey."
+    },
+    {
+      "time": 215.74,
+      "type": "speech",
+      "text": "Okay."
+    },
+    {
+      "time": 216.28,
+      "type": "speech",
+      "text": "Stop."
+    },
+    {
+      "time": 220.25,
+      "type": "speech",
+      "text": "Rob's so low."
+    },
+    {
+      "time": 221.51,
+      "type": "speech",
+      "text": "There's no one."
+    },
+    {
+      "time": 222.61,
+      "type": "speech",
+      "text": "John."
+    },
+    {
+      "time": 223.11,
+      "type": "speech",
+      "text": "Come on."
+    },
+    {
+      "time": 223.71,
+      "type": "speech",
+      "text": "Come on, John."
+    },
+    {
+      "time": 225.24,
+      "type": "speech",
+      "text": "Got this, John."
+    },
+    {
+      "time": 226.92,
+      "type": "speech",
+      "text": "He's still lit."
+    },
+    {
+      "time": 227.5,
+      "type": "speech",
+      "text": "Push him."
+    },
+    {
+      "time": 227.92,
+      "type": "speech",
+      "text": "Push him."
+    },
+    {
+      "time": 228.38,
+      "type": "speech",
+      "text": "please angles no safe is done 116 no fucking discord oh that is so trippy"
+    },
+    {
+      "time": 280.78,
+      "type": "speech",
+      "text": "oh you're getting rushed my friend i know i better start doing what i'm best at timing"
+    },
+    {
+      "time": 300.85,
+      "type": "speech",
+      "text": "perfectly"
+    },
+    {
+      "time": 314.88,
+      "type": "laughter",
+      "class": "Laughter",
+      "score": 0.2304
+    },
+    {
+      "time": 318.6,
+      "type": "speech",
+      "text": "i gave you a free shot you missed it and fell inside i'm clipping that bro"
+    },
+    {
+      "time": 329.28,
+      "type": "laughter",
+      "class": "Laughter",
+      "score": 0.1433
+    },
+    {
+      "time": 329.47,
+      "type": "speech",
+      "text": "it was right on beat too i just can't stop laughing at that boy i tried to do tricks"
+    },
+    {
+      "time": 333.12,
+      "type": "laughter",
+      "class": "Laughter",
+      "score": 0.3868
+    },
+    {
+      "time": 333.6,
+      "type": "laughter",
+      "class": "Laughter",
+      "score": 0.7872
+    },
+    {
+      "time": 333.6,
+      "type": "laughter",
+      "class": "Giggle",
+      "score": 0.2876
+    },
+    {
+      "time": 338.72,
+      "type": "speech",
+      "text": "off his first time you're fighting already oh i hear it i hear it sounds like freaking jack"
+    },
+    {
+      "time": 349.81,
+      "type": "speech",
+      "text": "or i'm making stuff up"
+    },
+    {
+      "time": 355.14,
+      "type": "speech",
+      "text": "you're probably hearing it through my mic or my headphones"
+    },
+    {
+      "time": 374.01,
+      "type": "speech",
+      "text": "man stop these guys i hate this spot i can't even build here oh my god i thought i broke"
+    },
+    {
+      "time": 398.42,
+      "type": "speech",
+      "text": "that steering good no i had to reload bro if i had ammo there you would have gone"
+    },
+    {
+      "time": 413.72,
+      "type": "speech",
+      "text": "okay you got this people you got it you got it you got it i'll be sold to the beat time into the beat"
+    },
+    {
+      "time": 418.74,
+      "type": "speech",
+      "text": "crash"
+    },
+    {
+      "time": 421.37,
+      "type": "speech",
+      "text": "yo yeah trickshot do a trickshot"
+    },
+    {
+      "time": 422.87,
+      "type": "speech",
+      "text": "use one use one use one"
+    },
+    {
+      "time": 423.99,
+      "type": "speech",
+      "text": "c'mon c'mon c'mon"
+    },
+    {
+      "time": 424.93,
+      "type": "speech",
+      "text": "oh no"
+    },
+    {
+      "time": 427.68,
+      "type": "laughter",
+      "class": "Laughter",
+      "score": 0.2137
+    },
+    {
+      "time": 427.87,
+      "type": "speech",
+      "text": "you got it you got it"
+    },
+    {
+      "time": 429.88,
+      "type": "speech",
+      "text": "360 360"
+    },
+    {
+      "time": 431.54,
+      "type": "speech",
+      "text": "come on 360"
+    },
+    {
+      "time": 433.44,
+      "type": "laughter",
+      "class": "Laughter",
+      "score": 0.2125
+    },
+    {
+      "time": 433.56,
+      "type": "speech",
+      "text": "i'll let him i'll let him get it"
+    },
+    {
+      "time": 435.12,
+      "type": "speech",
+      "text": "my trickshot"
+    },
+    {
+      "time": 443.45,
+      "type": "speech",
+      "text": "sorry that was too funny"
+    },
+    {
+      "time": 445.03,
+      "type": "speech",
+      "text": "end this with one shot"
+    },
+    {
+      "time": 446.17,
+      "type": "speech",
+      "text": "play the music save"
+    },
+    {
+      "time": 447.39,
+      "type": "speech",
+      "text": "play the music save"
+    },
+    {
+      "time": 449.13,
+      "type": "speech",
+      "text": "oh no"
+    },
+    {
+      "time": 451.45,
+      "type": "speech",
+      "text": "oh no"
+    },
+    {
+      "time": 457.03,
+      "type": "speech",
+      "text": "music"
+    },
+    {
+      "time": 458.48,
+      "type": "speech",
+      "text": "oh yeah"
+    },
+    {
+      "time": 459.46,
+      "type": "speech",
+      "text": "it's hard to play when you're playing"
+    },
+    {
+      "time": 461.52,
+      "type": "speech",
+      "text": "all right"
+    },
+    {
+      "time": 461.94,
+      "type": "speech",
+      "text": "what is going on who's in a war zone"
+    },
+    {
+      "time": 492.0,
+      "type": "laughter",
+      "class": "Laughter",
+      "score": 0.1084
+    },
+    {
+      "time": 492.48,
+      "type": "laughter",
+      "class": "Laughter",
+      "score": 0.1254
+    },
+    {
+      "time": 498.72,
+      "type": "laughter",
+      "class": "Baby laughter",
+      "score": 0.1061
+    },
+    {
+      "time": 504.0,
+      "type": "speech",
+      "text": "no"
+    },
+    {
+      "time": 507.12,
+      "type": "speech",
+      "text": "just add more health"
+    },
+    {
+      "time": 514.0,
+      "type": "speech",
+      "text": "oh my god"
+    },
+    {
+      "time": 532.07,
+      "type": "speech",
+      "text": "funny like your services"
+    },
+    {
+      "time": 538.94,
+      "type": "speech",
+      "text": "because i'm not that good a plumber honestly"
+    },
+    {
+      "time": 541.69,
+      "type": "speech",
+      "text": "but yeah it's good"
+    },
+    {
+      "time": 542.97,
+      "type": "speech",
+      "text": "she's like reporting now recording recording one last shot"
+    },
+    {
+      "time": 560.79,
+      "type": "speech",
+      "text": "nice save you gotta save you guys save your services"
+    },
+    {
+      "time": 570.31,
+      "type": "speech",
+      "text": "on the beat bro i'm out of here into level fight and i don't watch this right i'm watching"
+    },
+    {
+      "time": 594.84,
+      "type": "speech",
+      "text": "to watch it let's see some hey there's some way where you play this"
+    },
+    {
+      "time": 599.05,
+      "type": "speech",
+      "text": "oh"
+    },
+    {
+      "time": 599.23,
+      "type": "speech",
+      "text": "okay"
+    },
+    {
+      "time": 606.21,
+      "type": "speech",
+      "text": "let's see what's this thing recording"
+    },
+    {
+      "time": 611.88,
+      "type": "speech",
+      "text": "so"
+    },
+    {
+      "time": 623.29,
+      "type": "speech",
+      "text": "i'm"
+    },
+    {
+      "time": 628.86,
+      "type": "speech",
+      "text": "a beat up"
+    },
+    {
+      "time": 656.07,
+      "type": "speech",
+      "text": "gg"
+    },
+    {
+      "time": 658.16,
+      "type": "speech",
+      "text": "200 points"
+    },
+    {
+      "time": 658.9,
+      "type": "speech",
+      "text": "almost dead"
+    },
+    {
+      "time": 664.56,
+      "type": "speech",
+      "text": "i'm not"
+    },
+    {
+      "time": 665.0,
+      "type": "speech",
+      "text": "who you spoke to today"
+    },
+    {
+      "time": 665.78,
+      "type": "speech",
+      "text": "are you"
+    },
+    {
+      "time": 666.52,
+      "type": "speech",
+      "text": "that trap is no cone"
+    },
+    {
+      "time": 669.4,
+      "type": "speech",
+      "text": "yeah"
+    },
+    {
+      "time": 671.67,
+      "type": "speech",
+      "text": "um"
+    },
+    {
+      "time": 673.8,
+      "type": "speech",
+      "text": "first time in like years"
+    },
+    {
+      "time": 678.58,
+      "type": "speech",
+      "text": "wait michael is in the game"
+    },
+    {
+      "time": 679.8,
+      "type": "speech",
+      "text": "i like how we're like we're all"
+    },
+    {
+      "time": 682.51,
+      "type": "speech",
+      "text": "not warmed up whatever i've got better"
+    },
+    {
+      "time": 686.12,
+      "type": "speech",
+      "text": "michael"
+    },
+    {
+      "time": 687.56,
+      "type": "speech",
+      "text": "yeah okay oh my gosh"
+    },
+    {
+      "time": 691.22,
+      "type": "speech",
+      "text": "oh my gosh"
+    },
+    {
+      "time": 692.02,
+      "type": "speech",
+      "text": "That hog is just crazy"
+    },
+    {
+      "time": 696.51,
+      "type": "speech",
+      "text": "How was that a headshot? I shot your foot"
+    },
+    {
+      "time": 699.29,
+      "type": "speech",
+      "text": "I know"
+    },
+    {
+      "time": 703.11,
+      "type": "speech",
+      "text": "Gold pulled"
+    },
+    {
+      "time": 711.17,
+      "type": "speech",
+      "text": "What the"
+    },
+    {
+      "time": 727.86,
+      "type": "speech",
+      "text": "Shoot him in the storm. He's in the storm"
+    },
+    {
+      "time": 730.26,
+      "type": "speech",
+      "text": "Fail"
+    },
+    {
+      "time": 735.94,
+      "type": "speech",
+      "text": "Oh my god"
+    },
+    {
+      "time": 736.32,
+      "type": "laughter",
+      "class": "Laughter",
+      "score": 0.138
+    },
+    {
+      "time": 748.91,
+      "type": "speech",
+      "text": "I'm lagging so hard"
+    },
+    {
+      "time": 749.96,
+      "type": "speech",
+      "text": "Oh he has a rapid fire"
+    },
+    {
+      "time": 752.22,
+      "type": "speech",
+      "text": "Shit"
+    },
+    {
+      "time": 755.76,
+      "type": "speech",
+      "text": "Double press, double press"
+    },
+    {
+      "time": 757.78,
+      "type": "speech",
+      "text": "Double press? How am I supposed to press them both?"
+    },
+    {
+      "time": 766.38,
+      "type": "speech",
+      "text": "Oh no"
+    },
+    {
+      "time": 768.05,
+      "type": "speech",
+      "text": "I'm dead by him"
+    },
+    {
+      "time": 769.08,
+      "type": "speech",
+      "text": "Nice dive"
+    },
+    {
+      "time": 772.32,
+      "type": "speech",
+      "text": "Take this"
+    },
+    {
+      "time": 775.28,
+      "type": "speech",
+      "text": "I don't know, the PC aim assist is nerfed"
+    },
+    {
+      "time": 778.96,
+      "type": "speech",
+      "text": "It's worse than consoles"
+    },
+    {
+      "time": 780.72,
+      "type": "speech",
+      "text": "Oh"
+    },
+    {
+      "time": 786.61,
+      "type": "speech",
+      "text": "No, please play the"
+    },
+    {
+      "time": 790.18,
+      "type": "speech",
+      "text": "squad team"
+    },
+    {
+      "time": 790.44,
+      "type": "speech",
+      "text": "Do you have time?"
+    },
+    {
+      "time": 793.62,
+      "type": "speech",
+      "text": "Oh"
+    },
+    {
+      "time": 795.58,
+      "type": "speech",
+      "text": "Yo, Taha almost killed the whole team"
+    },
+    {
+      "time": 798.31,
+      "type": "speech",
+      "text": "Oh yeah"
+    },
+    {
+      "time": 799.09,
+      "type": "speech",
+      "text": "That's so scary"
+    },
+    {
+      "time": 802.01,
+      "type": "speech",
+      "text": "No, Taha was smooth again"
+    },
+    {
+      "time": 804.93,
+      "type": "speech",
+      "text": "You were literally enjoying the driving"
+    },
+    {
+      "time": 808.57,
+      "type": "speech",
+      "text": "Remember I showed you"
+    },
+    {
+      "time": 811.53,
+      "type": "speech",
+      "text": "Lewis Hamilton?"
+    },
+    {
+      "time": 812.75,
+      "type": "speech",
+      "text": "What are you talking about?"
+    },
+    {
+      "time": 815.76,
+      "type": "speech",
+      "text": "Oh, someone got laser"
+    },
+    {
+      "time": 817.58,
+      "type": "speech",
+      "text": "Oh yeah"
+    },
+    {
+      "time": 819.22,
+      "type": "speech",
+      "text": "I love the laser, it's so funny"
+    },
+    {
+      "time": 828.07,
+      "type": "speech",
+      "text": "You ain't hitting me with that hog"
+    },
+    {
+      "time": 832.98,
+      "type": "speech",
+      "text": "Who has a machine gun, bro?"
+    },
+    {
+      "time": 835.36,
+      "type": "speech",
+      "text": "Now break that"
+    },
+    {
+      "time": 842.27,
+      "type": "speech",
+      "text": "Connected"
+    },
+    {
+      "time": 842.83,
+      "type": "speech",
+      "text": "Watch out"
+    },
+    {
+      "time": 849.02,
+      "type": "speech",
+      "text": "No, no, no"
+    },
+    {
+      "time": 850.14,
+      "type": "speech",
+      "text": "Taha's prank"
+    },
+    {
+      "time": 853.69,
+      "type": "speech",
+      "text": "I don't want to smoke, Michael"
+    },
+    {
+      "time": 862.2,
+      "type": "speech",
+      "text": "You don't want to smoke?"
+    },
+    {
+      "time": 864.75,
+      "type": "speech",
+      "text": "I'm just about to kill Michael"
+    },
+    {
+      "time": 876.6,
+      "type": "speech",
+      "text": "The whole way"
+    },
+    {
+      "time": 886.12,
+      "type": "speech",
+      "text": "Nice"
+    },
+    {
+      "time": 895.81,
+      "type": "speech",
+      "text": "I have to fight"
+    },
+    {
+      "time": 899.49,
+      "type": "speech",
+      "text": "I blocked him off too fast"
+    },
+    {
+      "time": 901.31,
+      "type": "speech",
+      "text": "I'm dead? Oh my"
+    },
+    {
+      "time": 907.42,
+      "type": "speech",
+      "text": "One of my side jumps"
+    },
+    {
+      "time": 909.03,
+      "type": "speech",
+      "text": "Oh my god"
+    },
+    {
+      "time": 913.14,
+      "type": "speech",
+      "text": "Oh my god, you know"
+    },
+    {
+      "time": 914.6,
+      "type": "speech",
+      "text": "Nice, he's dead"
+    },
+    {
+      "time": 915.5,
+      "type": "speech",
+      "text": "Not dead"
+    },
+    {
+      "time": 917.96,
+      "type": "speech",
+      "text": "Look at both of those"
+    },
+    {
+      "time": 920.88,
+      "type": "speech",
+      "text": "Nice, nice"
+    },
+    {
+      "time": 923.2,
+      "type": "speech",
+      "text": "Oh, good one"
+    },
+    {
+      "time": 925.44,
+      "type": "energy",
+      "class": "Screaming",
+      "score": 0.1333
+    },
+    {
+      "time": 925.92,
+      "type": "energy",
+      "class": "Screaming",
+      "score": 0.4858
+    },
+    {
+      "time": 928.41,
+      "type": "speech",
+      "text": "What?"
+    },
+    {
+      "time": 939.51,
+      "type": "speech",
+      "text": "Taha 100"
+    },
+    {
+      "time": 941.6,
+      "type": "speech",
+      "text": "Michael dead?"
+    },
+    {
+      "time": 942.96,
+      "type": "speech",
+      "text": "No, they're both low"
+    },
+    {
+      "time": 944.48,
+      "type": "speech",
+      "text": "In this box, in my body"
+    },
+    {
+      "time": 946.96,
+      "type": "speech",
+      "text": "Leave it, leave it, leave it"
+    },
+    {
+      "time": 949.58,
+      "type": "speech",
+      "text": "Nice"
+    },
+    {
+      "time": 955.26,
+      "type": "speech",
+      "text": "Nice, nice"
+    },
+    {
+      "time": 956.36,
+      "type": "speech",
+      "text": "Yo, right here with me, with me, with me, hurry up"
+    },
+    {
+      "time": 964.38,
+      "type": "speech",
+      "text": "No, yo, yo, you shouldn't come"
+    },
+    {
+      "time": 966.1,
+      "type": "speech",
+      "text": "through my door"
+    },
+    {
+      "time": 967.68,
+      "type": "speech",
+      "text": "Save me, save me, save me"
+    },
+    {
+      "time": 970.34,
+      "type": "speech",
+      "text": "We're right here, right here"
+    },
+    {
+      "time": 972.16,
+      "type": "speech",
+      "text": "Nice, not yours"
+    },
+    {
+      "time": 974.98,
+      "type": "speech",
+      "text": "A box, a box, oh, you got a box"
+    },
+    {
+      "time": 979.86,
+      "type": "speech",
+      "text": "Great"
+    },
+    {
+      "time": 980.22,
+      "type": "speech",
+      "text": "Oh, I got no shield"
+    },
+    {
+      "time": 985.43,
+      "type": "speech",
+      "text": "Oh my god, holy"
+    },
+    {
+      "time": 988.64,
+      "type": "speech",
+      "text": "Hey, let's get him low first"
+    },
+    {
+      "time": 990.32,
+      "type": "speech",
+      "text": "And then let's go"
+    },
+    {
+      "time": 991.26,
+      "type": "speech",
+      "text": "Oh my god"
+    },
+    {
+      "time": 995.59,
+      "type": "speech",
+      "text": "Hit him on 30, oh my god"
+    },
+    {
+      "time": 1004.29,
+      "type": "speech",
+      "text": "Just sky hard"
+    },
+    {
+      "time": 1004.99,
+      "type": "speech",
+      "text": "Take care of Michael, man"
+    },
+    {
+      "time": 1007.05,
+      "type": "speech",
+      "text": "I got drones"
+    },
+    {
+      "time": 1010.9,
+      "type": "speech",
+      "text": "75, he's building up, he's trying to cone me"
+    },
+    {
+      "time": 1014.54,
+      "type": "speech",
+      "text": "He coned you, he's boxing himself in his own"
+    },
+    {
+      "time": 1019.21,
+      "type": "speech",
+      "text": "Taha's pulling up with you"
+    },
+    {
+      "time": 1020.29,
+      "type": "speech",
+      "text": "My bad"
+    },
+    {
+      "time": 1026.0,
+      "type": "speech",
+      "text": "John, you good?"
+    },
+    {
+      "time": 1030.01,
+      "type": "speech",
+      "text": "I'm dead, I'm dead, I'm dead"
+    },
+    {
+      "time": 1031.11,
+      "type": "speech",
+      "text": "I come down, Ricky?"
+    },
+    {
+      "time": 1040.08,
+      "type": "speech",
+      "text": "Oh, get on me"
+    },
+    {
+      "time": 1042.53,
+      "type": "speech",
+      "text": "Alright, I'm high"
+    },
+    {
+      "time": 1047.62,
+      "type": "speech",
+      "text": "You can only buy like 300 dollars"
+    },
+    {
+      "time": 1050.8,
+      "type": "speech",
+      "text": "What?"
+    },
+    {
+      "time": 1052.34,
+      "type": "speech",
+      "text": "I think it's complete bullshit that you just"
+    },
+    {
+      "time": 1054.74,
+      "type": "speech",
+      "text": "aim me like that"
+    },
+    {
+      "time": 1065.56,
+      "type": "speech",
+      "text": "GG's"
+    },
+    {
+      "time": 1066.91,
+      "type": "speech",
+      "text": "Bro"
+    },
+    {
+      "time": 1074.93,
+      "type": "speech",
+      "text": "I don't have bad aim"
+    },
+    {
+      "time": 1077.07,
+      "type": "speech",
+      "text": "I know this for a fact because I play FPS games"
+    },
+    {
+      "time": 1079.96,
+      "type": "speech",
+      "text": "But like"
+    },
+    {
+      "time": 1080.54,
+      "type": "speech",
+      "text": "It's just the"
+    },
+    {
+      "time": 1082.98,
+      "type": "speech",
+      "text": "It's just the"
+    },
+    {
+      "time": 1086.81,
+      "type": "speech",
+      "text": "Woah"
+    },
+    {
+      "time": 1089.26,
+      "type": "speech",
+      "text": "Nice shot"
+    },
+    {
+      "time": 1090.14,
+      "type": "speech",
+      "text": "My only hope here is to absolutely shit on someone"
+    },
+    {
+      "time": 1098.81,
+      "type": "speech",
+      "text": "Oh my god, save"
+    },
+    {
+      "time": 1100.17,
+      "type": "speech",
+      "text": "Alright, save"
+    },
+    {
+      "time": 1101.97,
+      "type": "speech",
+      "text": "I guess I just suck at this game"
+    },
+    {
+      "time": 1107.21,
+      "type": "speech",
+      "text": "Can't seem to hit anything"
+    },
+    {
+      "time": 1110.98,
+      "type": "speech",
+      "text": "Yo"
+    },
+    {
+      "time": 1111.62,
+      "type": "speech",
+      "text": "Alright, that's one"
+    },
+    {
+      "time": 1114.54,
+      "type": "speech",
+      "text": "Okay"
+    },
+    {
+      "time": 1116.57,
+      "type": "speech",
+      "text": "I'll give you a chicken like pizza"
+    },
+    {
+      "time": 1119.11,
+      "type": "speech",
+      "text": "Oh my god"
+    },
+    {
+      "time": 1121.47,
+      "type": "speech",
+      "text": "Oh my god"
+    },
+    {
+      "time": 1122.93,
+      "type": "speech",
+      "text": "Alright yo, listen to this one"
+    },
+    {
+      "time": 1126.33,
+      "type": "speech",
+      "text": "Yo, stop bringing my ass up, bro"
+    },
+    {
+      "time": 1128.55,
+      "type": "speech",
+      "text": "Yo, stop bringing my ass up, bro"
+    },
+    {
+      "time": 1130.6,
+      "type": "speech",
+      "text": "That sounds exactly like John"
+    },
+    {
+      "time": 1133.14,
+      "type": "speech",
+      "text": "That sounds exactly like John"
+    },
+    {
+      "time": 1133.16,
+      "type": "speech",
+      "text": "It is John"
+    },
+    {
+      "time": 1134.74,
+      "type": "speech",
+      "text": "What?"
+    },
+    {
+      "time": 1141.85,
+      "type": "speech",
+      "text": "No way"
+    },
+    {
+      "time": 1143.05,
+      "type": "speech",
+      "text": "That would be laser"
+    },
+    {
+      "time": 1143.77,
+      "type": "speech",
+      "text": "No way, bro"
+    },
+    {
+      "time": 1148.96,
+      "type": "speech",
+      "text": "How?"
+    },
+    {
+      "time": 1156.38,
+      "type": "speech",
+      "text": "What is happening?"
+    },
+    {
+      "time": 1162.02,
+      "type": "speech",
+      "text": "God damn it, bro"
+    },
+    {
+      "time": 1163.3,
+      "type": "speech",
+      "text": "I mean, I was scared for my life"
+    },
+    {
+      "time": 1165.14,
+      "type": "speech",
+      "text": "I'm a look fish"
+    },
+    {
+      "time": 1172.05,
+      "type": "speech",
+      "text": "Is that random?"
+    },
+    {
+      "time": 1177.01,
+      "type": "speech",
+      "text": "I'm sorry"
+    },
+    {
+      "time": 1178.19,
+      "type": "speech",
+      "text": "Shut the fuck up"
+    },
+    {
+      "time": 1179.37,
+      "type": "speech",
+      "text": "It's a game, man"
+    },
+    {
+      "time": 1181.87,
+      "type": "speech",
+      "text": "Hello"
+    },
+    {
+      "time": 1184.42,
+      "type": "speech",
+      "text": "What the fuck you up there?"
+    },
+    {
+      "time": 1186.26,
+      "type": "speech",
+      "text": "You know what? I think I'm just bad"
+    },
+    {
+      "time": 1190.04,
+      "type": "speech",
+      "text": "That's it, everybody around me is just literally"
+    },
+    {
+      "time": 1192.38,
+      "type": "speech",
+      "text": "I think you should just start saying GG more"
+    },
+    {
+      "time": 1194.78,
+      "type": "speech",
+      "text": "Yeah, yeah"
+    },
+    {
+      "time": 1196.7,
+      "type": "speech",
+      "text": "Nah, fuck that"
+    },
+    {
+      "time": 1197.68,
+      "type": "speech",
+      "text": "Let's fight"
+    },
+    {
+      "time": 1200.66,
+      "type": "speech",
+      "text": "No, we will not, Michael, where are you?"
+    },
+    {
+      "time": 1205.76,
+      "type": "speech",
+      "text": "Oh my"
+    },
+    {
+      "time": 1209.96,
+      "type": "speech",
+      "text": "I had my fish out, Michael"
+    },
+    {
+      "time": 1227.84,
+      "type": "speech",
+      "text": "Bro, that, but still"
+    },
+    {
+      "time": 1229.2,
+      "type": "speech",
+      "text": "I thought you just walked over"
+    },
+    {
+      "time": 1237.48,
+      "type": "speech",
+      "text": "Oh, knocked"
+    },
+    {
+      "time": 1245.03,
+      "type": "speech",
+      "text": "What?"
+    },
+    {
+      "time": 1247.24,
+      "type": "speech",
+      "text": "You saved, you were literally on top of John there"
+    },
+    {
+      "time": 1249.04,
+      "type": "speech",
+      "text": "Oh no"
+    },
+    {
+      "time": 1257.96,
+      "type": "speech",
+      "text": "Save's got no whites if you wanna play the heal game"
+    },
+    {
+      "time": 1260.72,
+      "type": "speech",
+      "text": "I have no whites, too"
+    },
+    {
+      "time": 1264.77,
+      "type": "speech",
+      "text": "To your left"
+    },
+    {
+      "time": 1271.7,
+      "type": "speech",
+      "text": "Nice"
+    },
+    {
+      "time": 1273.3,
+      "type": "speech",
+      "text": "Let's go, Michael"
+    },
+    {
+      "time": 1275.55,
+      "type": "speech",
+      "text": "Oh, safe in Michael, that's a dead man"
+    },
+    {
+      "time": 1277.29,
+      "type": "speech",
+      "text": "Alright, Michael, keep your asshole clenched, man"
+    },
+    {
+      "time": 1280.54,
+      "type": "speech",
+      "text": "It is clenched"
+    },
+    {
+      "time": 1282.04,
+      "type": "speech",
+      "text": "Nice, good job, good job"
+    },
+    {
+      "time": 1283.82,
+      "type": "speech",
+      "text": "That's how you win"
+    },
+    {
+      "time": 1292.27,
+      "type": "speech",
+      "text": "Alright, I'm hit, yo, I'm hit, I'm hit"
+    },
+    {
+      "time": 1294.23,
+      "type": "speech",
+      "text": "I'm hit, Michael"
+    },
+    {
+      "time": 1298.18,
+      "type": "speech",
+      "text": "Go down"
+    },
+    {
+      "time": 1299.8,
+      "type": "speech",
+      "text": "Michael"
+    },
+    {
+      "time": 1303.28,
+      "type": "speech",
+      "text": "You added the"
+    },
+    {
+      "time": 1306.43,
+      "type": "speech",
+      "text": "other side"
+    },
+    {
+      "time": 1308.01,
+      "type": "speech",
+      "text": "Downside"
+    },
+    {
+      "time": 1308.37,
+      "type": "speech",
+      "text": "Not my Wi-Fi"
+    },
+    {
+      "time": 1315.99,
+      "type": "speech",
+      "text": "Ah, I beamed"
+    },
+    {
+      "time": 1318.07,
+      "type": "speech",
+      "text": "I'm with you, I'm with you"
+    },
+    {
+      "time": 1319.53,
+      "type": "speech",
+      "text": "I'm with you"
+    },
+    {
+      "time": 1321.61,
+      "type": "speech",
+      "text": "Peace"
+    },
+    {
+      "time": 1327.24,
+      "type": "speech",
+      "text": "Breno's 60, John's on me"
+    },
+    {
+      "time": 1329.02,
+      "type": "speech",
+      "text": "Hold on, John, I'm not with you"
+    },
+    {
+      "time": 1330.66,
+      "type": "speech",
+      "text": "Man, I wish I knew how to edit"
+    },
+    {
+      "time": 1334.89,
+      "type": "speech",
+      "text": "No, don't walk in"
+    },
+    {
+      "time": 1336.79,
+      "type": "speech",
+      "text": "Oh"
+    },
+    {
+      "time": 1340.28,
+      "type": "speech",
+      "text": "Watch out, watch out, watch out"
+    },
+    {
+      "time": 1341.5,
+      "type": "speech",
+      "text": "Watch out, watch out"
+    },
+    {
+      "time": 1343.44,
+      "type": "speech",
+      "text": "Watch out, watch out, watch out"
+    },
+    {
+      "time": 1346.67,
+      "type": "speech",
+      "text": "John, how high so low, Taha?"
+    },
+    {
+      "time": 1347.67,
+      "type": "speech",
+      "text": "John, you gotta tell me when you're pushing, bro"
+    },
+    {
+      "time": 1349.92,
+      "type": "speech",
+      "text": "He's dead"
+    },
+    {
+      "time": 1351.64,
+      "type": "speech",
+      "text": "Dead, dude"
+    },
+    {
+      "time": 1352.42,
+      "type": "speech",
+      "text": "Yeah, but for, like, next time"
+    },
+    {
+      "time": 1355.02,
+      "type": "speech",
+      "text": "Use your eyes"
+    },
+    {
+      "time": 1359.67,
+      "type": "speech",
+      "text": "No, Storm's gonna come in eventually"
+    },
+    {
+      "time": 1364.47,
+      "type": "speech",
+      "text": "Bren for 7"
+    },
+    {
+      "time": 1367.02,
+      "type": "speech",
+      "text": "Hey, Taha's 60"
+    },
+    {
+      "time": 1368.83,
+      "type": "speech",
+      "text": "Behind you"
+    },
+    {
+      "time": 1372.01,
+      "type": "speech",
+      "text": "No, not Taha, not Taha"
+    },
+    {
+      "time": 1373.41,
+      "type": "speech",
+      "text": "Damn"
+    },
+    {
+      "time": 1378.26,
+      "type": "speech",
+      "text": "Goddamn"
+    }
+  ]
+}
